@@ -1,0 +1,21 @@
+Dataset Information
+==================
+
+The dataset used in this project is too large to be stored in GitHub.
+
+Download Link:
+
+https://drive.google.com/file/d/1NkYkzhRAbduNKmYF719mTgaOnhj0BYur/view?usp=drive_link
+
+Instructions:
+-------------
+1. Download the dataset from the link above.
+2. Place the downloaded CSV file in the root folder of this project or a "data/" folder if you prefer.
+3. Make sure the filename remains "student_mental_health_burnout_1M.csv".
+4. After placing the dataset, you can run the scripts or notebooks in this repository.
+
+Notes:
+------
+- This repository contains only the code and instructions.
+- Dataset is hosted externally due to GitHub size limitations.
+- Ensure you have sufficient disk space to store and process the dataset.
